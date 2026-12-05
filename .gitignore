@@ -1,0 +1,6 @@
+# Secrets et mots de passe
+.env
+
+# Fichiers journaux et temporaires
+*.log
+tmp/
